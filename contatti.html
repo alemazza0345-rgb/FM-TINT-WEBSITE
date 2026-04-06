@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti - FM TINTEGGIATURE srls</title>
+    <meta name="description" content="Contatta FM TINTEGGIATURE srls per preventivi gratuiti e informazioni su tinteggiature a Milano.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27><rect rx=%2712%27 width=%2764%27 height=%2764%27 fill=%27%232d3e50%27/><text x=%2750%25%27 y=%2755%25%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27 font-size=%2730%27 fill=%27white%27 font-family=%27sans-serif%27 font-weight=%27bold%27>FM</text></svg>">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div id="loader" class="loader" aria-hidden="true"><div class="loader-spinner"></div></div>
+    <a href="#main-content" class="skip-link">Vai al contenuto principale</a>
+    <header id="header">
+        <div class="header-inner">
+            <div class="brand">
+                <div class="logo-text">FM</div>
+                <div><h1>FM TINTEGGIATURE</h1><span class="brand-sub">srls</span></div>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Apri menu"><span></span><span></span><span></span></button>
+            <nav id="nav" role="navigation" aria-label="Menu principale">
+                <a href="index.html">Home</a>
+                <a href="chi-siamo.html">Chi siamo</a>
+                <a href="contatti.html" class="active">Contatti</a>
+                <a href="contatti.html" class="nav-cta">Preventivo Gratuito</a>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <section class="page-hero">
+            <h2 class="reveal">Contattaci</h2>
+            <p class="reveal">Siamo a tua disposizione per preventivi, informazioni e consulenze</p>
+        </section>
+        <section class="contatti-content">
+            <div class="contatti-grid">
+                <div class="contatti-form-wrap reveal">
+                    <h3>Inviaci un messaggio</h3>
+                    <form id="contactForm" action="#" method="post">
+                        <div class="form-group"><label for="nome">Nome e Cognome</label><input type="text" id="nome" name="nome" placeholder="Il tuo nome" required></div>
+                        <div class="form-group"><label for="telefono">Telefono</label><input type="tel" id="telefono" name="telefono" placeholder="Il tuo numero"></div>
+                        <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="La tua email" required></div>
+                        <div class="form-group"><label for="servizio">Tipo di servizio</label><select id="servizio" name="servizio"><option value="">Seleziona...</option><option>Tinteggiatura interna</option><option>Tinteggiatura esterna</option><option>Decorazioni e finiture</option><option>Verniciatura industriale</option><option>Ripristino e restauro</option><option>Consulenza colori</option><option>Altro</option></select></div>
+                        <div class="form-group"><label for="messaggio">Messaggio</label><textarea id="messaggio" name="messaggio" placeholder="Descrivi il tuo progetto..." rows="5" required></textarea></div>
+                        <button type="submit" class="btn btn-primary">Invia Richiesta</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+                <div class="contatti-info-wrap reveal">
+                    <div class="info-card"><div class="info-icon">&#128205;</div><h4>Indirizzo</h4><p>Via Esempio 123<br>20100 Milano (MI)</p></div>
+                    <div class="info-card"><div class="info-icon">&#128222;</div><h4>Telefono</h4><p><a href="tel:+39123456789">0123 456789</a></p></div>
+                    <div class="info-card"><div class="info-icon">&#9993;</div><h4>Email</h4><p><a href="mailto:info@fmtinteggiature.it">info@fmtinteggiature.it</a></p></div>
+                    <div class="info-card"><div class="info-icon">&#128337;</div><h4>Orari</h4><p>Lun - Ven: 8:00 - 18:00<br>Sab: 9:00 - 13:00</p></div>
+                </div>
+            </div>
+        </section>
+        <section class="map-section reveal">
+            <h3 class="section-title">Dove Siamo</h3>
+            <div class="map-container"><iframe title="Mappa FM TINTEGGIATURE" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d178432.2!2d9.1!3d45.46!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c1493f1275e7%3A0x3cffcd13c6740e8d!2sMilano%20MI!5e0!3m2!1sit!2sit!4v1" width="100%" height="400" style="border:0;border-radius:12px" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col"><h4>FM TINTEGGIATURE srls</h4><p>Tinteggiature civili e industriali a Milano e provincia.</p></div>
+            <div class="footer-col"><h4>Contatti</h4><p>Via Esempio 123, 20100 Milano<br>Tel: <a href="tel:+39123456789">0123 456789</a><br>Email: <a href="mailto:info@fmtinteggiature.it">info@fmtinteggiature.it</a></p></div>
+            <div class="footer-col"><h4>Seguici</h4><div class="footer-social"><a href="https://wa.me/39123456789" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="whatsapp.svg" alt="WhatsApp"></a><a href="https://www.facebook.com/fmtinteggiature" target="_blank" rel="noopener" aria-label="Facebook"><img src="facebook.svg" alt="Facebook"></a><a href="https://www.instagram.com/fmtinteggiature" target="_blank" rel="noopener" aria-label="Instagram"><img src="instagram.svg" alt="Instagram"></a><a href="https://www.linkedin.com/company/fmtinteggiature" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="linkedin.svg" alt="LinkedIn"></a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 FM TINTEGGIATURE srls - P.IVA 12345678901</p></div>
+    </footer>
+    <button id="backToTop" class="back-to-top" aria-label="Torna in alto">&#8679;</button>
+    <a href="https://wa.me/39123456789" target="_blank" rel="noopener" class="whatsapp-float" aria-label="WhatsApp"><img src="whatsapp.svg" alt="WhatsApp"></a>
+</body>
+</html>
