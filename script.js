@@ -86,14 +86,11 @@ document.addEventListener('keydown', function(e) {
 // FORM
 document.addEventListener('DOMContentLoaded', function() {
     var form = document.getElementById('contactForm');
-    if (form) {
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-            var msg = document.getElementById('formMessage');
-            msg.textContent = 'Grazie per averci contattato! Ti risponderemo al piu presto.';
-            msg.style.color = '#25D366';
-            form.reset();
-        });
+    var msg = document.getElementById('formMessage');
+    // Show success message if redirected back after submission
+    if (window.location.search.indexOf('inviato=1') !== -1 && msg) {
+        msg.textContent = 'Grazie per averci contattato! Ti risponderemo al piu presto.';
+        msg.style.color = '#25D366';
     }
 });
 

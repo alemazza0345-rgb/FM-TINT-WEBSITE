@@ -14,7 +14,7 @@ header{position:fixed;top:0;left:0;width:100%;background:rgba(45,62,80,.97);back
 header.scrolled{box-shadow:0 2px 20px rgba(0,0,0,.2)}
 .header-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:.8rem 2rem}
 .brand{display:flex;align-items:center;gap:.8rem}
-.logo-text{background:linear-gradient(135deg,#4e7bbf,#ffd700);color:#fff;font-size:1.5rem;font-weight:800;width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:10px}
+.brand-logo{height:48px;width:auto;border-radius:8px;object-fit:contain}
 .brand h1{font-size:1.2rem;margin:0;line-height:1.2}
 .brand-sub{font-size:.75rem;color:#ffd700;font-weight:600;letter-spacing:2px;text-transform:uppercase}
 nav{display:flex;align-items:center;gap:1.5rem}
@@ -44,6 +44,12 @@ nav a:hover{color:#ffd700}
 .btn-lg{padding:1rem 2.5rem;font-size:1.1rem}
 .btn-whatsapp{background:#25D366;color:#fff}
 .btn-whatsapp:hover{background:#1da851;transform:translateY(-2px)}
+.btn-instagram{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;display:inline-flex;align-items:center;font-size:1.05rem}
+.btn-instagram:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(225,48,108,.4)}
+.instagram-showroom{text-align:center;margin-top:3rem;padding:2.5rem;background:linear-gradient(135deg,#fafafa,#f0f0f0);border-radius:16px;border:2px dashed #e1306c}
+.instagram-showroom .instagram-icon{font-size:3rem;margin-bottom:.5rem}
+.instagram-showroom h4{font-size:1.3rem;color:#2d3e50;margin-bottom:.5rem}
+.instagram-showroom p{color:#666;margin-bottom:1.5rem;font-weight:300}
 /* STATS */
 .stats{background:#2d3e50;padding:3rem 2rem;color:#fff}
 .stats-grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center}
@@ -64,7 +70,7 @@ nav a:hover{color:#ffd700}
 .servizio-card p{color:#555;font-size:.95rem;line-height:1.6}
 /* GALLERY */
 .gallery{padding:5rem 2rem;background:#fff;max-width:1200px;margin:0 auto}
-.gallery-images{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.gallery-images{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
 .gallery-item{position:relative;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:4/3}
 .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .gallery-item:hover img{transform:scale(1.08)}
@@ -127,6 +133,17 @@ footer{background:#1a2533;color:#ccc;padding:0;position:static}
 /* REVEAL ANIMATION */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
 .reveal.active{opacity:1;transform:translateY(0)}
+/* COOKIE BANNER */
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;background:rgba(26,37,51,.97);backdrop-filter:blur(10px);color:#fff;padding:0;z-index:9999;transform:translateY(100%);transition:transform .4s ease}
+.cookie-banner.visible{transform:translateY(0)}
+.cookie-banner.hidden{transform:translateY(100%)}
+.cookie-content{max-width:1200px;margin:0 auto;padding:1.2rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.cookie-content p{font-size:.9rem;margin:0;flex:1;line-height:1.5;color:#ccc}
+.cookie-content a{color:#ffd700;text-decoration:underline}
+.cookie-buttons{display:flex;gap:.8rem;flex-shrink:0}
+.btn-sm{padding:.5rem 1.2rem;font-size:.85rem;border-radius:20px}
+.btn-outline-dark{border:1px solid #ccc;color:#ccc;background:transparent;cursor:pointer;transition:all .3s}
+.btn-outline-dark:hover{background:#fff;color:#1a2533}
 /* RESPONSIVE */
 @media(max-width:968px){
 .servizi-grid,.recensioni-list{grid-template-columns:repeat(2,1fr)}
@@ -140,7 +157,8 @@ footer{background:#1a2533;color:#ccc;padding:0;position:static}
 .hamburger{display:flex}
 nav{position:fixed;top:0;right:-100%;width:70%;height:100vh;background:#2d3e50;flex-direction:column;padding:5rem 2rem 2rem;gap:1.5rem;transition:right .4s;box-shadow:-5px 0 20px rgba(0,0,0,.3)}
 nav.open{right:0}
-.servizi-grid,.gallery-images,.recensioni-list{grid-template-columns:1fr}
+.servizi-grid,.recensioni-list{grid-template-columns:repeat(2,1fr)}
+.gallery-images{grid-template-columns:repeat(2,1fr)}
 .hero h2{font-size:1.8rem}
 .hero{min-height:80vh;padding:7rem 1.5rem 3rem}
 .header-inner{padding:.8rem 1rem}
